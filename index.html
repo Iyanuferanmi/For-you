@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102f28">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>A Christmas Story Written for You</title>
+<style>
+:root{--ink:#412a32;--muted:#795b65;--rose:#a63e58;--deep:#79263f;--paper:#fffaf8;--line:#e8ced1;--shadow:0 30px 90px #6f314326;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{min-height:100%;scroll-behavior:smooth}body{margin:0;min-height:100svh;color:var(--ink);font-family:var(--sans);background:radial-gradient(ellipse at 12% 12%,#fff5e7 0,transparent 40%),radial-gradient(ellipse at 92% 85%,#e7beca 0,transparent 47%),linear-gradient(140deg,#f6dfdb,#f9f0e9 60%,#f4dce1);overflow-x:hidden}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #be617a;outline-offset:4px}.decor{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.orbit{position:absolute;border:1px solid #b578873b;border-radius:50%;width:75vw;height:75vw;min-width:440px;min-height:440px;right:-32vw;top:-35vw}.orbit.two{right:-27vw;top:-30vw}.petal{position:absolute;display:block;width:12px;height:20px;border-radius:80% 10% 80% 10%;background:#d598a9;opacity:.27;transform:rotate(40deg);animation:float 9s ease-in-out infinite alternate}.petal:nth-of-type(2n){background:#b35270;opacity:.15}.petal:nth-of-type(3n){animation-duration:13s}@keyframes float{to{transform:translate(15px,-28px) rotate(75deg)}}
+.shell{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:40px 18px}.letter{width:min(100%,760px);background:var(--paper);border:1px solid #fff;border-radius:28px;box-shadow:var(--shadow);position:relative;overflow:hidden}.letter:before{content:"";position:absolute;inset:12px;border:1px solid #e9d8d4;border-radius:19px;pointer-events:none}.top{position:relative;padding:29px 38px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.21em;text-transform:uppercase;color:var(--rose)}.step-text{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.08em}.progress{height:3px;margin:17px 38px 0;background:#f1dfdf;border-radius:20px;overflow:hidden}.progress>span{display:block;height:100%;background:linear-gradient(90deg,#b65d75,#a63e58);border-radius:20px;transition:width .45s ease}.stage{position:relative;padding:36px 48px 28px;min-height:460px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.page{width:100%;max-width:590px;animation:appear .55s ease both}.page[hidden]{display:none}.motif{width:72px;height:72px;margin:0 auto 22px;display:grid;place-items:center;color:var(--rose);border:1px solid var(--line);border-radius:50%;background:radial-gradient(#fff,#f9e8e7)}.motif svg{width:38px;height:38px;stroke:currentColor;stroke-width:1.45;fill:none;stroke-linecap:round;stroke-linejoin:round}.overline{color:var(--rose);font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:10px;margin:0 0 13px}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.11;letter-spacing:-.045em;margin:0 auto 20px;max-width:570px;font-size:clamp(36px,6vw,59px);text-wrap:balance}h1 em,h2 em{color:var(--rose);font-weight:400}p{font-size:16px;line-height:1.8;color:var(--muted);margin:0 auto 13px;max-width:515px;text-wrap:pretty}.small-note{font-size:12px;line-height:1.7;color:var(--muted);margin:18px auto 0}.rule{width:50px;height:1px;background:#c78e9e;margin:25px auto}.reasons{list-style:none;padding:0;margin:22px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:9px;max-width:520px;text-align:left}.reasons li{background:#faf0ed;border:1px solid #eedcda;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.45;color:#694551;display:flex;gap:9px;align-items:center}.reasons li span{color:var(--rose);font-size:16px}.distance{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:22px;line-height:1.4;margin:20px 0}.distance-art{width:min(100%,290px);height:62px;margin:0 auto 14px;display:block;color:var(--rose)}.photo{display:none;max-width:100%;width:190px;height:150px;object-fit:cover;border-radius:14px;margin:0 auto 20px;border:5px solid white;box-shadow:0 8px 22px #6f314320}.photo.visible{display:block}.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:27px auto 0}.primary,.secondary{border:1px solid transparent;border-radius:999px;min-height:48px;padding:13px 26px;font-size:14px;font-weight:650;transition:transform .18s,background .18s}.primary{background:var(--deep);color:white;box-shadow:0 6px 16px #79263f26}.primary:hover{background:#95344e;transform:translateY(-2px)}.secondary{color:var(--deep);background:transparent;border-color:#c8a0ab}.secondary:hover{background:#f4e4e6}.nav{padding:0 38px 35px;display:flex;justify-content:space-between;align-items:center;gap:12px}.back{border:0;background:none;color:var(--muted);padding:12px 4px;font-size:13px}.back:hover{color:var(--deep)}.back:disabled{visibility:hidden}.dots{display:flex;gap:7px}.dot{width:6px;height:6px;border-radius:50%;background:#e4cbd1;transition:background .2s,transform .2s}.dot.active{background:var(--rose);transform:scale(1.5)}.signature{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:21px;margin-top:21px}.question{font-size:clamp(40px,7.5vw,68px)}.answer-actions{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.status{min-height:18px;font-size:12px;color:var(--muted);margin-top:12px}.footer{padding:0 25px 22px;text-align:center;color:#95757e;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.confetti{position:fixed;pointer-events:none;z-index:10;top:-22px;animation:fall var(--duration) cubic-bezier(.15,.6,.6,1) forwards;color:var(--c);font-size:var(--size)}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(520deg);opacity:.05}}@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){.shell{padding:18px 12px}.letter{border-radius:22px}.letter:before{inset:8px;border-radius:15px}.top{padding:23px 23px 0}.progress{margin:15px 23px 0}.stage{padding:28px 24px 20px;min-height:420px}.motif{width:57px;height:57px;margin-bottom:16px}.motif svg{width:31px;height:31px}p{font-size:15px;line-height:1.65}h1,h2{margin-bottom:17px}.reasons{gap:7px}.reasons li{padding:10px 9px;font-size:12px}.nav{padding:0 23px 27px}.primary,.secondary{padding:12px 20px;font-size:13px}.choices{gap:9px}.footer{padding-bottom:19px}.overline{letter-spacing:.16em}.eyebrow{letter-spacing:.15em}}
+@media(max-width:350px){.reasons{grid-template-columns:1fr}.stage{padding-left:20px;padding-right:20px}.top{gap:6px}.nav{padding-left:19px;padding-right:19px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.confetti{display:none}}
+
+/* Christmas edition */
+:root{--ink:#183b31;--muted:#52645b;--rose:#9b3446;--deep:#9b3446;--paper:#fffaf0;--line:#e6d6b4;--shadow:0 28px 90px #001b1680}
+body{background:radial-gradient(ellipse at 12% 12%,#47705c80,transparent 46%),radial-gradient(ellipse at 90% 90%,#6e263955,transparent 50%),linear-gradient(145deg,#102e27,#164536 62%,#0e3028)}
+.letter{border:1px solid #d7b974;border-radius:25px}.letter:before{border-color:#dac79e}.top{padding-top:39px}.eyebrow{color:#8c3742}.progress{background:#ebdfc6}.progress>span{background:linear-gradient(90deg,#ae8144,#9b3446)}.motif{background:radial-gradient(#fffdf5,#f4e7cc);border-color:#e6d6b4;color:#9b3446}.rule{background:#ba9959}.reasons li{background:#f5efdf;border-color:#e6d9b9;color:#39574b}.primary{background:#9b3446;box-shadow:0 6px 16px #9b344633}.primary:hover{background:#792b3b}.secondary{color:#244e3e;border-color:#a9b6a1}.secondary:hover{background:#ebefdf}.dot{background:#d9cba9}.dot.active{background:#9b3446}.footer{color:#786a50}.orbit{border-color:#d9bd7130}.petal{display:none}.lights{position:absolute;top:0;left:0;right:0;height:25px;display:flex;justify-content:space-around;pointer-events:none}.lights:before{content:'';position:absolute;top:-8px;width:100%;height:21px;border-bottom:1px solid #be9b59;border-radius:0 0 50% 50%}.lights i{position:relative;width:7px;height:11px;margin-top:8px;background:#c59049;border-radius:45%;box-shadow:0 0 10px #d6b566}.lights i:nth-child(3n){background:#a23f4d;box-shadow:0 0 9px #d66a77}.lights i:nth-child(3n+1){background:#e7c871;box-shadow:0 0 9px #e7c871}.snow{position:absolute;top:-20px;color:#fff9e8;opacity:var(--opacity);font-size:var(--size);animation:snowfall var(--speed) linear infinite;animation-delay:var(--delay)}@keyframes snowfall{to{transform:translate(var(--drift),110vh) rotate(160deg)}}
+.gift-art{width:90px;height:90px;margin:0 auto 13px;display:block;filter:drop-shadow(0 6px 8px #724b3020)}.gift-art .lid{transform-origin:45px 30px;transition:transform .4s}.gift-open:hover .lid{transform:translateY(-5px) rotate(-5deg)}.gift-open{display:inline-flex;flex-direction:column;align-items:center;border:0;background:none;color:inherit;padding:0}.gift-open .primary{display:inline-block}.gift-open:disabled{opacity:.65;cursor:default}.gift-open:disabled .primary{background:#777c6e;box-shadow:none}.countdown[hidden],.reveal[hidden],.gate[hidden]{display:none}.reveal{animation:appear .6s ease both}.question{font-size:clamp(39px,7vw,64px)}.date-seal{display:inline-block;color:#91703a;font-size:11px;font-weight:650;letter-spacing:.16em;text-transform:uppercase;margin:5px auto 15px}.tree-art{width:90px;height:103px;margin:0 auto 14px;display:block}.christmas-note{color:#8c3742;font-family:var(--serif);font-size:20px;font-style:italic}.stage{min-height:490px}.page:focus-visible,h1:focus-visible,h2:focus-visible{outline:2px solid #b99b56;outline-offset:4px}.gate .small-note{max-width:390px}
+@media(max-width:560px){.top{padding-top:33px}.stage{min-height:440px}.tree-art{width:70px;height:80px}.gift-art{width:76px;height:76px}.eyebrow{font-size:9px}.choices{gap:8px}.gift-open .primary{padding:13px 24px}}
+@media(prefers-reduced-motion:reduce){.snow{display:none}}
+
+/* A short, interactive countdown replaces the calendar-based lock. */
+.opening-count{display:grid;place-items:center;min-height:105px;margin:12px auto 18px}
+.opening-count[hidden]{display:none}
+.opening-count strong{font:400 clamp(68px,13vw,104px) var(--serif);color:var(--rose);animation:countPop .8s ease both}
+@keyframes countPop{from{opacity:0;transform:scale(.55)}45%{opacity:1;transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.opening-count strong{animation:none}}
+</style>
+</head>
+<body>
+<div class="decor" aria-hidden="true"><div class="orbit"></div><div class="orbit two"></div><i class="petal" style="left:8%;top:16%"></i><i class="petal" style="left:17%;top:75%;animation-delay:-2s"></i><i class="petal" style="left:88%;top:39%;animation-delay:-4s"></i><i class="petal" style="left:76%;top:91%"></i><i class="petal" style="left:30%;top:6%"></i><i class="petal" style="left:5%;top:58%"></i><i class="petal" style="left:93%;top:81%"></i><i class="petal" style="left:68%;top:10%"></i></div>
+<main class="shell">
+<article class="letter" aria-label="A Christmas story written for you"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="top"><span class="eyebrow">A Christmas story · For you</span><span id="stepText" class="step-text">01 / 06</span></header>
+<div class="progress" role="progressbar" aria-label="Letter progress" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1"><span id="progressBar" style="width:16.67%"></span></div>
+<div class="stage" id="stage">
+<section class="page" data-page="0" aria-labelledby="welcomeTitle">
+<svg class="tree-art" viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4l3 9 10 0-8 6 3 10-8-6-8 6 3-10-8-6h10z" fill="#c49a48"/><path d="M50 23L30 51H39L19 77H32L9 100H91L68 77H81L61 51H70Z" fill="#235944"/><path d="M28 75q22 17 45-2M37 49q14 11 27 2" fill="none" stroke="#d0ae60" stroke-width="2"/><g fill="#d6b365"><circle cx="50" cy="42" r="3"/><circle cx="35" cy="69" r="3"/><circle cx="66" cy="67" r="3"/><circle cx="48" cy="88" r="3"/></g><g fill="#a83b4c"><circle cx="55" cy="57" r="3"/><circle cx="25" cy="91" r="3"/><circle cx="73" cy="91" r="3"/></g><rect x="45" y="100" width="10" height="8" fill="#8d6941"/></svg>
+<p class="overline">Chapter one · A Christmas surprise</p>
+<h1 id="welcomeTitle" tabindex="-1">A Christmas story <em>for you.</em></h1>
+<p class="date-seal">For <span data-name>someone special</span> · Christmas 2026</p>
+<p>Hi, beautiful. Christmas is a season of love, gratitude, and beautiful beginnings. This year, I wanted to give you something a little different: a story, written just for you.</p>
+<p>Every chapter is a little piece of what getting to know you has meant to me. And somewhere at the end, there is one more Christmas surprise.</p>
+<div class="rule"></div><p class="signature">With love, <span data-sender>Feranmi</span> ♡</p>
+</section>
+<section class="page" data-page="1" aria-labelledby="storyTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 11h24a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5h-8l-8 7v-7h-8a5 5 0 0 1-5-5V16a5 5 0 0 1 5-5z"/><path d="M24 27c-13-8-4-15 0-9 4-6 13 1 0 9z"/></svg></div>
+<p class="overline">Chapter two · Once upon a time</p>
+<h2 id="storyTitle" tabindex="-1">It started with <em>a social media DM.</em></h2>
+<img id="memoryPhoto" class="photo" alt="A special memory" >
+<p id="storyCopy">Getting to know you has been such a lovely experience, a blessing actually. Somewhere along the way, our conversations became something I looked forward to, and you became someone I wanted to know more deeply.</p>
+<p>Sometimes, the most beautiful gifts arrive without wrapping or ribbons. I am grateful for the way our story is unfolding.</p>
+</section>
+<section class="page" data-page="2" aria-labelledby="admireTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 38C-1 22 11 7 24 18c13-11 25 4 0 20z"/><path d="M36 8v8m-4-4h8M10 35v6m-3-3h6"/></svg></div>
+<p class="overline">Chapter three · The adorable gifts</p>
+<h2 id="admireTitle" tabindex="-1">What I appreciate <em>about you.</em></h2>
+<p>Not every Christmas gift comes in a box. Here are some of the adorable things I appreciate about you.</p>
+<ul class="reasons" id="reasons"></ul>
+<p class="small-note">And I look forward to discovering even more about the adorable person you are.</p>
+</section>
+<section class="page" data-page="3" aria-labelledby="distanceTitle" hidden>
+<svg class="distance-art" viewBox="0 0 290 62" aria-hidden="true"><path d="M29 34 C92 -15 185 80 261 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5"/><circle cx="29" cy="34" r="5" fill="currentColor"/><circle cx="261" cy="25" r="5" fill="currentColor"/><path d="M145 38c-20-13-8-24 0-14 8-10 20 1 0 14z" fill="#fffaf8" stroke="currentColor" stroke-width="1.7"/><text x="18" y="55" font-size="9" fill="currentColor">ME</text><text x="247" y="13" font-size="9" fill="currentColor">YOU</text></svg>
+<p class="overline">Chapter four · Christmas across the miles</p>
+<h2 id="distanceTitle" tabindex="-1">Far apart, <em>but never far from my thoughts.</em></h2>
+<p>I wish I could spend this Christmas with you, hold your hand, look into your eyes, and tell you all of this in person.</p>
+<p>But I don't want the miles between us to decide what we can become. I want to be intentional about getting to know you, supporting your dreams, and making beautiful memories together.</p>
+<p class="distance">Distance is part of our story, not the limit of it.</p>
+</section>
+<section class="page" data-page="4" aria-labelledby="wishTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m24 5 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1z"/><path d="M24 21v9m-4-4h8"/></svg></div>
+<p class="overline">Chapter five · My Christmas wish</p>
+<h2 id="wishTitle" tabindex="-1">A little wish <em>for the days ahead.</em></h2>
+<p>As Christmas reminds us to be grateful for the blessings in our lives, I find myself grateful for the opportunity to know you.</p>
+<p>My wish for you is joy everlasting, peace, laughter, and the beautiful fulfillment of your dreams. And for us, I hope we can continue to grow closer, encourage each other, and make memories worth keeping and cherishing.</p>
+<p class="christmas-note">Some of the best gifts are the beginnings of something beautiful.</p>
+</section>
+<section class="page" data-page="5" aria-labelledby="giftTitle" hidden>
+<div class="gate" id="giftGate">
+<p class="overline">Chapter six · One final Christmas gift</p>
+<h2 id="giftTitle" tabindex="-1">A gift <em>just for you.</em></h2>
+<p id="gateCopy">There is one last thing I want to share with you. When you're ready, unwrap your final Christmas surprise.</p>
+<div class="opening-count" id="openingCount" hidden role="status" aria-live="polite" aria-label="Countdown to your Christmas surprise"><strong id="countNumber">3</strong></div>
+<button class="gift-open" id="openGift"><svg class="gift-art" viewBox="0 0 90 90" aria-hidden="true"><rect x="12" y="36" width="66" height="45" rx="4" fill="#9b3446"/><rect x="39" y="36" width="12" height="45" fill="#d9b66c"/><g class="lid"><rect x="8" y="25" width="74" height="15" rx="3" fill="#b64a55"/><rect x="39" y="25" width="12" height="15" fill="#edcf84"/><path d="M45 25C12 25 18 4 32 12L45 25C78 25 72 4 58 12L45 25" fill="none" stroke="#c49a48" stroke-width="4"/></g></svg><span class="primary" id="giftLabel">Unwrap your gift ♡</span></button>
+<p class="small-note" id="gateNote">A little countdown, then something straight from my heart. ♡</p>
+</div>
+<div class="reveal" id="giftReveal" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 40C-3 23 10 5 24 18 38 5 51 23 24 40z"/><path d="M24 4v6m-3-3h6"/></svg></div>
+<p class="overline">December 25, 2026 · From my heart</p>
+<p class="christmas-note">Merry Christmas, beautiful. ♡</p>
+<p>Of all the things I could wish for this Christmas, one of the things I would love most is the chance to build something meaningful with you.</p>
+<p>I really want to build a God-centered relationship with you; and get to build a world with you.</p>
+<p>I don't just want you to be a beautiful memory from 2024. I would love for us to give what we share a chance to grow, with patience, care, and intention.</p>
+<h2 class="question" id="questionTitle" tabindex="-1">I really love the way my days feel with you in them. Would you make me happy and be <em>my girlfriend?</em> ♡</h2>
+<div class="choices"><button class="primary" id="yesBtn">Yes, I will ♡</button><button class="secondary" id="talkBtn">Let's talk about it</button><button class="secondary" id="noBtn">Not at this time</button></div>
+<p class="small-note">Whatever your answer, I want it to be yours. Take all the time you need.</p>
+</div>
+</section>
+<section class="page" data-page="yes" aria-labelledby="yesTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 39C-2 23 12 7 24 18 36 7 50 23 24 39z"/><path d="m8 8 3 3m29-3-3 3M24 3v6"/></svg></div>
+<p class="overline">A Christmas to remember</p>
+<h2 id="yesTitle" tabindex="-1">Here's to <em>us.</em> ♡</h2>
+<p>What a beautiful way to begin a new chapter together. Merry Christmas, beautiful!</p>
+<p>I'm excited about what we can build together, one conversation, one memory, and one day at a time.</p>
+<p class="signature">Yours, <span data-sender>Francis</span></p>
+<div class="answer-actions"><button class="primary" data-copy="yes">Copy my answer ♡</button><button class="secondary" data-restart>Read it again</button></div>
+<p class="small-note">Your answer stays here until you choose to share it with me.</p>
+<p class="status" role="status"></p>
+</section>
+<section class="page" data-page="talk" aria-labelledby="talkTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M9 12h30v22H23l-9 7v-7H9z"/><path d="M15 22h18m-18 5h13"/></svg></div>
+<p class="overline">With patience and care</p>
+<h2 id="talkTitle" tabindex="-1">Of course. <em>Let's talk.</em></h2>
+<p>Thank you for taking the time to read this. I want us to be comfortable, honest, and open with each other.</p><p>There's no rush and no pressure. We can talk whenever you're ready.</p>
+<div class="answer-actions"><button class="primary" data-copy="talk">Copy my answer</button><button class="secondary" data-restart>Read it again</button></div>
+<p class="small-note">Your answer stays here until you choose to share it with me.</p>
+<p class="status" role="status"></p>
+</section>
+<section class="page" data-page="no" aria-labelledby="noTitle" hidden>
+<div class="motif" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 39C-2 23 12 7 24 18 36 7 50 23 24 39z"/></svg></div>
+<p class="overline">With respect and kindness</p><h2 id="noTitle" tabindex="-1">Thank you <em>for being honest.</em></h2>
+<p>I respect your answer. I am grateful that you took the time to read this, and I hope you have a wonderful Christmas.</p>
+<div class="answer-actions"><button class="primary" data-copy="no">Copy my answer</button><button class="secondary" data-restart>Read it again</button></div><p class="small-note">Your answer stays here until you choose to share it with me.</p><p class="status" role="status"></p>
+</section>
+</div>
+<nav class="nav" aria-label="Letter navigation"><button class="back" id="backBtn" disabled>← Back</button><div class="dots" aria-hidden="true"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><button class="primary" id="nextBtn">Begin our story →</button></nav>
+<div class="footer">Christmas 2026 · Made with thought, care &amp; a lot of love ♡</div>
+</article>
+</main>
+<script>
+// PERSONALIZE THESE VALUES before sending the website.
+// Optional photo: put a photo next to index.html and set photo: 'memory.jpg'.
+const personal = {
+  name: 'My Haven',
+  sender: 'Feranmi',
+  story: 'Getting to know you has been such a lovely experience. Somewhere along the way, our conversations became something I looked forward to, and you became someone I wanted to know more deeply.',
+  reasons: ['Your kindness', 'Your beautiful smile', 'The way you think', 'The joy you bring', 'Your lovely heart', 'The peace that comes with you'],
+  photo: ''
+};
+const pages=[...document.querySelectorAll('.page')];
+const back=document.getElementById('backBtn'),next=document.getElementById('nextBtn');
+const step=document.getElementById('stepText'),bar=document.getElementById('progressBar');
+const nav=document.querySelector('.nav'),progress=document.querySelector('.progress');
+let current=0;
+const gate=document.getElementById('giftGate'), reveal=document.getElementById('giftReveal');
+const openGift=document.getElementById('openGift');
+const openingCount=document.getElementById('openingCount');
+const countNumber=document.getElementById('countNumber');
+let openingTimer=null;
+function resetGift(){
+  if(openingTimer!==null){clearTimeout(openingTimer);openingTimer=null;}
+  gate.hidden=false;reveal.hidden=true;openingCount.hidden=true;
+  openGift.hidden=false;openGift.disabled=false;
+  document.getElementById('gateCopy').textContent="There is one last thing I want to share with you. When you're ready, unwrap your final Christmas surprise.";
+  document.getElementById('gateNote').hidden=false;
+}
+function revealGift(){
+  openingTimer=null;gate.hidden=true;reveal.hidden=false;
+  document.getElementById('questionTitle').focus({preventScroll:true});
+}
+function countdownStep(n){
+  if(n===0){revealGift();return;}
+  countNumber.textContent=String(n);
+  countNumber.style.animation='none';void countNumber.offsetWidth;countNumber.style.animation='';
+  openingTimer=setTimeout(()=>countdownStep(n-1),1000);
+}
+openGift.addEventListener('click',()=>{
+  if(openGift.disabled)return;
+  openGift.disabled=true;openGift.hidden=true;
+  document.getElementById('gateCopy').textContent='Your Christmas surprise is opening in…';
+  document.getElementById('gateNote').hidden=true;
+  openingCount.hidden=false;
+  countdownStep(3);
+});
+const decor=document.querySelector('.decor');
+for(let i=0;i<38;i++){const f=document.createElement('span');f.className='snow';f.textContent=i%5?'•':'❄';f.style.left=(i*71.37%100)+'%';f.style.setProperty('--size',(5+i%5*3)+'px');f.style.setProperty('--opacity',(.18+i%4*.13));f.style.setProperty('--speed',(10+i%7*2)+'s');f.style.setProperty('--delay',(-i*.83)+'s');f.style.setProperty('--drift',(i%2?35:-35)+'px');decor.append(f);}
+
+for(const el of document.querySelectorAll('[data-name]'))el.textContent=personal.name;
+for(const el of document.querySelectorAll('[data-sender]'))el.textContent=personal.sender;
+document.getElementById('storyCopy').textContent=personal.story;
+const reasons=document.getElementById('reasons');
+for(const reason of personal.reasons){const li=document.createElement('li'),heart=document.createElement('span');heart.setAttribute('aria-hidden','true');heart.textContent='♡';li.append(heart,document.createTextNode(reason));reasons.append(li);}
+if(personal.photo){const photo=document.getElementById('memoryPhoto');photo.addEventListener('load',()=>photo.classList.add('visible'));photo.src=personal.photo;}
+function show(page, focus=true){
+  
+  current=page;
+  if(page===5)resetGift();
+  const target=pages.find(el=>el.dataset.page===String(page));
+  pages.forEach(el=>el.hidden=el!==target);
+  const isAnswer=typeof page==='string';
+  const i=isAnswer?5:page;
+  step.textContent=String(i+1).padStart(2,'0')+' / 06';bar.style.width=((i+1)/6*100)+'%';progress.setAttribute('aria-valuenow',i+1);
+  document.querySelectorAll('.dot').forEach((el,j)=>el.classList.toggle('active',j===i));
+  nav.hidden=isAnswer;nav.style.display=isAnswer?'none':'flex';
+  back.disabled=i===0;next.style.visibility=i===5?'hidden':'visible';next.disabled=i===5;
+  next.textContent=i===0?'Begin our story →':i===4?'Your final gift →':'Continue →';
+  if(focus){target.querySelector('h1,h2').focus({preventScroll:true});window.scrollTo({top:0,behavior:'auto'});}
+}
+back.addEventListener('click',()=>{if(typeof current==='number'&&current>0)show(current-1);});
+next.addEventListener('click',()=>{if(typeof current==='number'&&current<5)show(current+1);});
+document.getElementById('yesBtn').addEventListener('click',()=>{{show('yes');celebrate();}});
+document.getElementById('talkBtn').addEventListener('click',()=>{show('talk');});
+document.getElementById('noBtn').addEventListener('click',()=>{show('no');});
+document.querySelectorAll('[data-restart]').forEach(b=>b.addEventListener('click',()=>show(0)));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const answer=b.dataset.copy==='yes'?`Yes, ${personal.sender}, I would love to be your girlfriend! ♡`:b.dataset.copy==='no'?`Thank you for the beautiful Christmas story, ${personal.sender}. I appreciate it, but I'm not ready for a relationship with you.`:`Thank you for the beautiful Christmas story, ${personal.sender}. I'd like us to talk about it. ♡`;
+ const status=b.closest('.page').querySelector('.status');
+ try{await navigator.clipboard.writeText(answer);status.textContent='Copied! You can paste it into a message whenever you want.';}catch{status.textContent=answer;}
+}));
+function celebrate(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<55;i++){const h=document.createElement('span');h.className='confetti';h.setAttribute('aria-hidden','true');h.textContent=i%3?'♡':'♥';h.style.left=Math.random()*100+'vw';h.style.setProperty('--c',['#9b3446','#d9b66c','#f0d8a5','#32765b'][i%4]);h.style.setProperty('--size',(10+Math.random()*22)+'px');h.style.setProperty('--duration',(2.5+Math.random()*2.5)+'s');h.style.setProperty('--drift',((Math.random()-.5)*150)+'px');h.style.animationDelay=Math.random()*.8+'s';document.body.append(h);setTimeout(()=>h.remove(),6000);}}
+show(0,false);
+</script>
+</body>
+</html>
